@@ -1,2 +1,4 @@
 Debes seguir los siguientes pasos:
--Accedee
+-Accede a la pagina 
+-Dale a intalar
+-Acepta los terminos y ve dandole a nex 
