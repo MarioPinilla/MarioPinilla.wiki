@@ -1,0 +1,1 @@
+Para usarlo metete en la página oficial de git uy ve provando comandos 
